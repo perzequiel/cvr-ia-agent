@@ -1,0 +1,48 @@
+# Dependencies
+node_modules
+.bun
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist
+build
+*.js.map
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Testing
+coverage
+.nyc_output
+
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Misc
+tmp
+temp
